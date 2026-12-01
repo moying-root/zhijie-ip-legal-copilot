@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:56:50.938Z",
+  "updatedAt": "2026-12-01T12:50:34.590Z",
   "status": [
     {
       "name": "国家知识产权局",
@@ -9,13 +9,13 @@
       "processed": 3,
       "errors": [
         {
-          "title": "一图速览2026年前10个月我国知识产权统计数据",
-          "url": "https://www.cnipa.gov.cn/art/2026/11/18/art_67_209177.html",
+          "title": "国家知识产权局公报（2026年第三期）",
+          "url": "https://www.cnipa.gov.cn/art/2026/11/30/art_93_209483.html",
           "message": "未能提取正文"
         },
         {
-          "title": "一图速览2026年前三季度我国知识产权统计数据",
-          "url": "https://www.cnipa.gov.cn/art/2026/11/11/art_67_209055.html",
+          "title": "一图速览2026年前10个月我国知识产权统计数据",
+          "url": "https://www.cnipa.gov.cn/art/2026/11/18/art_67_209177.html",
           "message": "未能提取正文"
         }
       ],
@@ -27,7 +27,7 @@
       "name": "知识产权新闻",
       "url": "https://www.cnipa.gov.cn/col/col53/index.html",
       "ok": true,
-      "found": 37,
+      "found": 36,
       "processed": 0,
       "errors": [],
       "aiWarnings": [],
@@ -38,13 +38,44 @@
       "url": "https://ipc.court.gov.cn/zh-cn/index.html",
       "ok": true,
       "found": 22,
-      "processed": 1,
+      "processed": 0,
       "errors": [],
       "aiWarnings": [],
       "fallbackUsed": false
     }
   ],
   "items": [
+    {
+      "title": "国家知识产权局公报（2026年第三期）",
+      "url": "https://www.cnipa.gov.cn/art/2026/11/30/art_93_209483.html",
+      "agency": "国家知识产权局",
+      "id": "1736edb980a35115",
+      "type": "行业新闻",
+      "summary": "2026-3.pdf",
+      "excerpt": "2026-3.pdf",
+      "impact": "原文摘录，不构成法律分析；请结合原文及附件核查。",
+      "publishedAt": "2026-11-30 14:20",
+      "discoveredAt": "2026-12-01T12:50:32.092Z",
+      "reviewStatus": "原文摘录 · 未经AI整理",
+      "summaryKind": "extract",
+      "contentCoverage": "网页正文；附件全文尚未解析",
+      "fetchError": "未能提取正文"
+    },
+    {
+      "title": "专利文献馆2026年12月公益讲座计划：“《集成电路布图设计保护条例》修订解读”专题",
+      "url": "https://www.cnipa.gov.cn/art/2026/12/1/art_75_209494.html",
+      "agency": "国家知识产权局",
+      "id": "057142a7bb40948b",
+      "type": "法律法规",
+      "summary": "日 期 讲座主题及内容 教师及单位 12 月 9 日 星期 三 《集成电路布图设计保护条例》修改介绍 主要内容 ： 介绍《集成电路布图设计保护条例》修改工作背景、主要过程和主要内容。 高 鹏 国家知识产权局条法司 讲座时间： 14:00 — 16:00 讲座形式：网络课堂直播 咨询电话： 010-62086805 网络课堂直播地址： https://cast.263live.net/COMVqu “专利文献众享 （patdoc） ”微信公众号发布公益讲座信息并提供专利文献服务 专利文献部 2026 年 12 月",
+      "excerpt": "日 期 讲座主题及内容 教师及单位 12 月 9 日 星期 三 《集成电路布图设计保护条例》修改介绍 主要内容 ： 介绍《集成电路布图设计保护条例》修改工作背景、主要过程和主要内容。 高 鹏 国家知识产权局条法司 讲座时间： 14:00 — 16:00 讲座形式：网络课堂直播 咨询电话： 010-62086805 网络课堂直播地址： https://cast.263live.net/COMVqu “专利文献众享 （patdoc） ”微信公众号发布公益讲座信息并提供专利文献服务 专利文献部 2026 年 12 月",
+      "impact": "原文摘录，不构成法律分析；请结合原文及附件核查。",
+      "publishedAt": "2026-12-01 12:17",
+      "discoveredAt": "2026-12-01T12:50:32.050Z",
+      "reviewStatus": "原文摘录 · 未经AI整理",
+      "summaryKind": "extract",
+      "contentCoverage": "网页正文"
+    },
     {
       "title": "中国法学会审判理论研究会知识产权审判理论专业委员会2026年年会在宁波召开",
       "url": "https://ipc.court.gov.cn/zh-cn/news/view-6343.html",
@@ -2096,6 +2127,8 @@
     "https://www.cnipa.gov.cn/art/2026/11/28/art_53_209475.html",
     "https://www.cnipa.gov.cn/art/2026/11/28/art_53_209474.html",
     "https://www.cnipa.gov.cn/art/2026/11/27/art_75_209453.html",
-    "https://ipc.court.gov.cn/zh-cn/news/view-6343.html"
+    "https://ipc.court.gov.cn/zh-cn/news/view-6343.html",
+    "https://www.cnipa.gov.cn/art/2026/12/1/art_75_209494.html",
+    "https://www.cnipa.gov.cn/art/2026/11/30/art_93_209483.html"
   ]
 }
