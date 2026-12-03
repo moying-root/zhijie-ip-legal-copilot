@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T19:00:13.072Z",
+  "updatedAt": "2026-12-03T22:41:38.902Z",
   "status": [
     {
       "name": "国家知识产权局",
@@ -33,7 +33,7 @@
       "url": "https://www.cnipa.gov.cn/col/col53/index.html",
       "ok": true,
       "found": 37,
-      "processed": 2,
+      "processed": 0,
       "errors": [],
       "aiWarnings": [],
       "fallbackUsed": false
