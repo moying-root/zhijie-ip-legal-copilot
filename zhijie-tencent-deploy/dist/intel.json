@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:43:41.729Z",
+  "updatedAt": "2026-12-27T03:15:51.726Z",
   "status": [
     {
       "name": "国家知识产权局",
@@ -17,6 +17,11 @@
           "title": "一图速览2026年前10个月我国知识产权统计数据",
           "url": "https://www.cnipa.gov.cn/art/2026/11/18/art_67_209177.html",
           "message": "未能提取正文"
+        },
+        {
+          "title": "一图速览2026年前三季度我国知识产权统计数据",
+          "url": "https://www.cnipa.gov.cn/art/2026/11/11/art_67_209055.html",
+          "message": "未能提取正文"
         }
       ],
       "aiWarnings": [],
@@ -28,7 +33,7 @@
       "url": "https://www.cnipa.gov.cn/col/col53/index.html",
       "ok": true,
       "found": 37,
-      "processed": 1,
+      "processed": 0,
       "errors": [],
       "aiWarnings": [],
       "fallbackUsed": false
